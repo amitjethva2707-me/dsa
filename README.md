@@ -977,6 +977,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/amitjethva2707-me/dsa/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/amitjethva2707-me/dsa/tree/master/1148-article-views-i) |
 | [1164-product-price-at-a-given-date](https://github.com/amitjethva2707-me/dsa/tree/master/1164-product-price-at-a-given-date) |
+| [1204-last-person-to-fit-in-the-bus](https://github.com/amitjethva2707-me/dsa/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1251-average-selling-price](https://github.com/amitjethva2707-me/dsa/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/amitjethva2707-me/dsa/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/amitjethva2707-me/dsa/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
